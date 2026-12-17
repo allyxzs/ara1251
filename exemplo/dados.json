@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Notebook A5",
+      "cost": 8.0,
+      "price": 14.9,
+      "units": 320,
+      "competitor": 13.5
+    },
+    {
+      "name": "Gel pen",
+      "cost": 2.4,
+      "price": 2.2,
+      "units": 900,
+      "competitor": 3.0
+    },
+    {
+      "name": "Desk lamp",
+      "cost": 42.0,
+      "price": 89.9,
+      "units": 75,
+      "competitor": 64.9
+    }
+  ]
+}
